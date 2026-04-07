@@ -1,0 +1,20 @@
+[project]
+name = "recommender-systems"
+version = "0.1.0"
+description = "COMP 262 Assignment 3"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "apyori>=1.1.2",
+    "pandas>=3.0.2",
+    "scikit-learn>=1.8.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.2",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
